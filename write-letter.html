@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Write a Letter | Time Capsule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>Time Capsule ♡</h2>
+        <a href="index.html">Home</a>
+        <a href="write-letter.html">Write a Letter</a>
+        <a href="my-capsules.html">My Capsules</a>
+        <a href="memories.html">Memories</a>
+    </div>
+
+    <section class="write-hero">
+        <div>
+            <p class="small-heading">A MESSAGE THROUGH TIME</p>
+            <h1>Dear Future Me...</h1>
+            <p>
+                Take a moment, write from your heart,
+                and leave a beautiful message for your future self.
+            </p>
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900"
+             alt="Writing a letter">
+    </section>
+
+    <section class="letter-section">
+
+        <h2>Create Your Time Capsule</h2>
+        <p>Your words today will become tomorrow's memories.</p>
+
+        <div class="letter-form">
+
+            <label>Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label>Your Letter</label>
+            <textarea id="message" placeholder="Write your thoughts, dreams and wishes..."></textarea>
+
+            <label>Open This Letter On</label>
+            <input type="date" id="date">
+
+            <button onclick="saveLetter()">Save My Letter ♡</button>
+
+        </div>
+
+    </section>
+
+    <div class="footer">
+        <h2>Time Capsule ♡</h2>
+        <p>Save Today, Remember Tomorrow.</p>
+        <p>© 2026 Time Capsule. Made with love.</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
