@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Memories | Time Capsule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <h2>Time Capsule ♡</h2>
+        <a href="index.html">Home</a>
+        <a href="write-letter.html">Write a Letter</a>
+        <a href="my-capsules.html">My Capsules</a>
+        <a href="memories.html">Memories</a>
+    </div>
+
+    <section class="memory-hero">
+
+        <div>
+            <p class="small-heading">COLLECT YOUR HAPPY MOMENTS</p>
+            <h1>My Beautiful Memories</h1>
+            <p>
+                Some moments pass, but the happiness they bring
+                stays in our hearts forever.
+            </p>
+        </div>
+
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=900"
+             alt="Beautiful flowers">
+
+    </section>
+
+
+    <section class="memory-section">
+
+        <h2>Preserve Your Precious Moments ♡</h2>
+
+        <p>Write down the little things that make life beautiful.</p>
+
+        <div class="memory-form">
+
+            <input type="text" id="memoryTitle"
+                   placeholder="Memory Title">
+
+            <textarea id="memoryText"
+                      placeholder="Write your beautiful memory..."></textarea>
+
+            <button onclick="saveMemory()">Save My Memory ♡</button>
+
+        </div>
+
+        <div id="memories"></div>
+
+    </section>
+
+
+    <div class="footer">
+        <h2>Time Capsule ♡</h2>
+        <p>Save Today, Remember Tomorrow.</p>
+        <p>© 2026 Time Capsule. Made with love.</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
